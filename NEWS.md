@@ -1,4 +1,4 @@
-# ggsegIca 2.0.3
+# ggsegIca 3.0.0
 
 * `ica` is rebuilt with the current ggseg.extra pipeline as S7
   `ggseg_atlas` objects; `region` now follows the label/region/display
