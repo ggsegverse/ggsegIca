@@ -41,6 +41,7 @@ pak::pak("ggsegverse/ggsegIca")
 
 ``` r
 library(ggseg)
+library(ggseg.formats)
 library(ggsegIca)
 
 plot(ica())
