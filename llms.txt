@@ -1,0 +1,59 @@
+# ggsegIca
+
+This package contains dataset for plotting the ICA atlas for ggseg.
+
+Beckmann CF & Smith SM (2004). Probabilistic independent component
+analysis for functional magnetic resonance imaging. *IEEE Transactions
+on Medical Imaging*, 23(2), 137-152.
+
+## Installation
+
+We recommend installing the ggseg-atlases through the ggseg
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
+
+``` r
+
+options(repos = c(
+  ggsegverse = "https://ggsegverse.r-universe.dev",
+  CRAN = "https://cloud.r-project.org"
+))
+
+install.packages("ggsegIca")
+```
+
+You can install this package from [GitHub](https://github.com/) with:
+
+``` r
+
+# install.packages("pak")
+pak::pak("ggsegverse/ggsegIca")
+```
+
+## ICA atlas
+
+``` r
+
+library(ggseg)
+library(ggseg.formats)
+library(ggsegIca)
+
+plot(ica())
+```
+
+![](reference/figures/README-ica-1.png)
+
+## Data source
+
+Beckmann CF & Smith SM (2004). Probabilistic independent component
+analysis for functional magnetic resonance imaging. *IEEE Transactions
+on Medical Imaging*, 23(2), 137-152.
+
+# Package index
+
+## Atlases
+
+Brain atlases bundled in this package
+
+- [`ica()`](https://ggsegverse.github.io/ggsegIca/reference/ica.md) :
+  ICA Probabilistic Cortical Parcellation
+
