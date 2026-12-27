@@ -21,7 +21,7 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/ggsegverse/ggsegIca/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegIca/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegIca)](https://ggseg.r-universe.dev/ggsegIca)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegIca)](https://ggsegverse.r-universe.dev/ggsegIca)
 <!-- badges: end -->
 
 This package contains dataset for plotting the ICA atlas for ggseg.
@@ -33,13 +33,13 @@ functional magnetic resonance imaging. *IEEE Transactions on Medical Imaging*,
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ```{r}
 #| label: install-r-universe
 #| eval: false
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
