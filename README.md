@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegIca/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegIca/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegIca.png)](https://ggseg.r-universe.dev/ggsegIca)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegIca.png)](https://ggsegverse.r-universe.dev/ggsegIca)
 <!-- badges: end -->
 
 This package contains dataset for plotting the ICA atlas for ggseg.
@@ -19,11 +19,11 @@ on Medical Imaging*, 23(2), 137-152.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
