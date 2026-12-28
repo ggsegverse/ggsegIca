@@ -1,3 +1,7 @@
+# ggsegIca 3.0.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegIca 3.0.0
 
 * `ica` is rebuilt with the current ggseg.extra pipeline as S7
