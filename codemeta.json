@@ -4,6 +4,7 @@
   "identifier": "ggsegIca",
   "description": "Probabilistic independent component analysis (ICA) cortical atlas for the 'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with 2D polygon geometry for use with 'ggseg'.",
   "name": "ggsegIca: ICA Atlas for the 'ggseg' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegIca/",
   "codeRepository": "https://github.com/ggsegverse/ggsegIca",
   "issueTracker": "https://github.com/ggsegverse/ggsegIca/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -143,7 +144,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "594.392KB",
+  "fileSize": "594.476KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegIca/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegIca/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegIca/actions/workflows/R-CMD-check.yaml"
