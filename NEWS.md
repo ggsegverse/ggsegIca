@@ -1,3 +1,7 @@
+# ggsegIca 3.0.2
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegIca 3.0.1
 
 - `region` drops the tokens that name no structure -- a hemisphere left
