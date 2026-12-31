@@ -1,12 +1,12 @@
 Package: ggsegIca
-Title: ICA Atlas for the 'ggsegverse' Ecosystem
-Version: 3.0.1
+Title: ICA Atlas for the 'ggseg' Ecosystem
+Version: 3.0.2
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
                     comment = c(ORCID = "0000-0002-5756-0223")))
 Description: Probabilistic independent component analysis (ICA) cortical atlas
-    for the 'ggsegverse' ecosystem. Provides a unified 'ggseg_atlas' object with
+    for the 'ggseg' ecosystem. Provides a unified 'ggseg_atlas' object with
     2D polygon geometry for use with 'ggseg'.
 License: MIT + file LICENSE
 Encoding: UTF-8
