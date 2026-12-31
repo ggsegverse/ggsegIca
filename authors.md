@@ -11,12 +11,12 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegIca/blob/main/DESCRIPTION)
 
 Mowinckel A (2026). *ggsegIca: ICA Atlas for the 'ggseg' Ecosystem*. R
-package version 3.0.1, <https://ggsegverse.github.io/ggsegIca/>.
+package version 3.0.2, <https://ggsegverse.github.io/ggsegIca/>.
 
     @Manual{,
       title = {ggsegIca: ICA Atlas for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
-      note = {R package version 3.0.1},
+      note = {R package version 3.0.2},
       url = {https://ggsegverse.github.io/ggsegIca/},
     }
